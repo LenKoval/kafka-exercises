@@ -1,0 +1,12 @@
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+gen/
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+*.log
